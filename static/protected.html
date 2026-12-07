@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>맛도리 피자 - 직원 전용</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍕</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <button id="logout-btn" class="logout-btn" style="display:none">🚪 로그아웃</button>
+                <h1>🍕 맛도리 피자</h1>
+                <button id="theme-toggle" class="theme-toggle" aria-label="어두운 테마 전환">🌙</button>
+            </div>
+            <p>직원 전용</p>
+        </div>
+    </header>
+
+    <main class="container" id="main-content" style="display:none">
+        <section id="protected-section">
+            <h2>🔑 직원 전용 화면</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">환영합니다! 로그인되었습니다. 직원 전용 정보입니다.</p>
+            <p id="auth-required-msg" style="display:none; color: var(--text-secondary);">🔒 로그인한 직원만 볼 수 있는 화면입니다. 계속하려면 <a href="login.html">로그인</a>하세요.</p>
+            <div id="protected-data"></div>
+        </section>
+    </main>
+
+    <script src="protected.js"></script>
+</body>
+</html>
