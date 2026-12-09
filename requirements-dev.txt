@@ -1,0 +1,6 @@
+# 실습용 개발 의존성 (테스트와 2일차 FastAPI)
+pytest==9.2.0
+httpx==0.29.0
+pytest-playwright==0.10.0
+fastapi==0.165.2
+uvicorn==0.55.0
